@@ -105,7 +105,13 @@ function renderInvite() {
   return `
     <div class="invite-screen">
       <div class="screen-top">${backButton()}</div>
-      <div class="invite-illustration" aria-hidden="true">🎂<span>✦</span><span>✧</span><span>✦</span></div>
+      <div class="invite-illustration" aria-hidden="true">
+        <span class="invite-spark invite-spark-one">✦</span>
+        <span class="invite-spark invite-spark-two">✧</span>
+        <span class="invite-spark invite-spark-three">✦</span>
+        <span class="cake-emoji">🎂</span>
+        <span class="space-pal crew-cyan invite-crew"><i class="party-hat"></i><i class="crew-pack"></i><i class="crew-visor"></i><i class="crew-leg crew-leg-left"></i><i class="crew-leg crew-leg-right"></i></span>
+      </div>
       <h1 class="screen-title">You're invited! 🎉</h1>
       <p class="invite-copy">Your presence is part of the present!</p>
       <div class="event-details">
