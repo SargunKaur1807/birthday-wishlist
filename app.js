@@ -53,10 +53,14 @@ function renderHome() {
     <div class="hero">
       <p class="birthday-kicker">✦ &nbsp; IT'S MY BIRTHDAY &nbsp; ✦</p>
       <h1>My Birthday is here</h1>
-      <p class="hero-subtitle">Just making it easier for the gift part</p>
+      <p class="hero-subtitle">You Are Invited</p>
       <button class="button glitter-button" type="button" data-action="start">
         lets gooo <span class="glitter-arrow" aria-hidden="true">➜</span>
       </button>
+      <div class="home-reader" aria-hidden="true">
+        <span class="space-pal crew-cyan reader-crew"><i class="party-hat"></i><i class="crew-pack"></i><i class="crew-visor"></i><i class="crew-leg crew-leg-left"></i><i class="crew-leg crew-leg-right"></i></span>
+        <span class="reading-book">📖</span>
+      </div>
     </div>`;
 }
 
