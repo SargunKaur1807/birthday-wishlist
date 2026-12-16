@@ -51,7 +51,7 @@ function backButton() {
 function renderHome() {
   return `
     <div class="hero">
-      <p class="birthday-kicker">✦ &nbsp; IT'S MY BIRTHDAY &nbsp; ✦</p>
+      <p class="birthday-kicker">✦ &nbsp; its my birthday wishlist. &nbsp; ✦</p>
       <h1>My Birthday is here</h1>
       <p class="hero-subtitle">You Are Invited</p>
       <button class="button glitter-button" type="button" data-action="start">
