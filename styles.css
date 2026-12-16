@@ -117,15 +117,6 @@ h1, p { margin-top: 0; }
 }
 .hero h1 { margin-bottom: 15px; font-size: clamp(48px, 8vw, 82px); line-height: 1.08; }
 .hero-subtitle { margin-bottom: 37px; color: var(--white); font-size: clamp(17px, 2.4vw, 22px); }
-.home-reader { position: relative; display: flex; width: 150px; height: 49px; align-items: flex-end; justify-content: center; margin: 0 auto; }
-.reader-crew { width: 54px; height: 66px; border-radius: 48% 48% 30% 30%; transform: rotate(-8deg); animation: reader-bob 3s ease-in-out infinite; }
-.reader-crew .crew-pack { top: 24px; height: 30px; }
-.reader-crew .crew-visor { top: 16px; right: -9px; width: 33px; height: 18px; }
-.reader-crew .crew-leg { bottom: -5px; width: 20px; height: 10px; border-radius: 50% 50% 5px 5px; }
-.reader-crew .crew-leg-left { left: -3px; transform: rotate(-42deg); }
-.reader-crew .crew-leg-right { right: -3px; transform: rotate(42deg); }
-.reader-crew .party-hat { top: -21px; left: 16px; border-right-width: 13px; border-bottom-width: 26px; border-left-width: 13px; }
-@keyframes reader-bob { 50% { transform: translateY(-4px) rotate(-5deg); } }
 
 .button {
   display: inline-flex;
