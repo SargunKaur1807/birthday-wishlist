@@ -215,6 +215,7 @@ h1, p { margin-top: 0; }
 .back-button:hover { color: var(--turquoise); }
 .gifts-screen .screen-title { text-align: center; }
 .gift-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.invite-cta { display: flex; width: fit-content; margin: 28px auto 0; }
 .gift-card {
   display: flex;
   min-height: 150px;
