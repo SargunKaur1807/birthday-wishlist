@@ -87,6 +87,9 @@ function renderGifts(items, big = false) {
             ${gift.description ? `<span class="gift-description">${gift.description}</span>` : ""}
           </button>`).join("")}
       </div>
+      <button class="button glitter-button invite-cta" type="button" data-action="invite">
+        See the invite <span class="glitter-arrow" aria-hidden="true">➜</span>
+      </button>
     </div>`;
 }
 
